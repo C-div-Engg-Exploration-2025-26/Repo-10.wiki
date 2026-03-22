@@ -2,25 +2,27 @@
 
 | Sl. No | Question | Answer | Objective | Function | Constraint |
 |--------|----------|--------|-----------|----------|------------|
-| 1 | Will the robot be designed for a specific surface? | Yes, designed to climb steps |  |  | ✅ |
+| 1 | Will the robot be designed for a specific surface? | Yes, designed to climb steps |  | ✅ |  |
 | 2 | What is the maximum step height? | 10–12 cm |  |  | ✅ |
 | 3 | Is the robot lightweight? | 2–3 kg |  |  | ✅ |
 | 4 | Is the bot user-friendly? | Yes |  |  | ✅ |
 | 5 | Is the control system programmable? | Yes | ✅ |  |  |
 | 6 | How is balance maintained? | Proper weight distribution |  | ✅ |  |
-| 7 | Is it weather resistant? | No |  |  | ✅ |
-| 8 | What is the speed of the bot? | 0.2–0.5 m/s |  |  | ✅ |
-| 9 | What is the total cost? | ₹2500 approx |  |  | ✅ |
-| 10 | Is it automatic or semi-automatic? | Semi-automatic |  |  | ✅ |
-| 11 | How will the bot climb steps? | Step-by-step mechanism |  | ✅ |  |
-| 12 | What durability is required? | Strong and robust |  |  | ✅ |
-| 13 | How will movement be controlled? | Control system |  | ✅ |  |
-| 14 | How will it grip steps? | Rubber grip wheels |  |  | ✅ |
-| 15 | What are the dimensions? | 1.5 × 1.5 × 1.5 ft |  |  | ✅ |
-| 16 | Operating time? | Approx. 2 hours |  |  | ✅ |
-| 17 | Main objective? | Efficient step climbing | ✅ |  |  |
-| 18 | Size objective? | Easy to handle | ✅ |  |  |
-| 19 | Scalability objective? | Future upgrades | ✅ |  |  |
+| 7 | Is it resistant to all weather conditions? | No |  |  | ✅ |
+| 8 | What would be the speed of the bot? | 0.2–0.5 m/s |  |  | ✅ |
+| 9 | What is the total project cost? | ₹2500 approx |  |  | ✅ |
+| 10 | Is the robot automatic or semi-automatic? | Semi-automatic |  |  | ✅ |
+| 11 | How will the bot move on steps? | Step-by-step mechanism |  | ✅ |  |
+| 12 | What durability objective is considered? | Strong and robust structure |  |  | ✅ |
+| 13 | How will the robot control its movements? | Through control system |  | ✅ |  |
+| 14 | How will the robot grip the steps? | Rubber grip wheels |  |  | ✅ |
+| 15 | What will be the dimensions of the bot? | 1.5 × 1.5 × 1.5 ft |  |  | ✅ |
+| 16 | How long can the robot operate continuously? | Approximately 2 hours |  |  | ✅ |
+| 17 | What is the main objective of bot? | Efficient step climbing | ✅ |  |  |
+| 18 | What is the size objective? | Easy to handle | ✅ |  |  |
+| 19 | What is scalability objective? | Future improvements | ✅ |  |  |
+
+
 Problem definition version 1.1
 Design a semi-automatic step-climbing robot that is stable, easy to handle, and capable of climbing steps efficiently and smoothly.
 
