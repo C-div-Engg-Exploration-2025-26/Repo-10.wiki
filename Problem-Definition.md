@@ -5,17 +5,17 @@
 | 1 | Will the robot be designed for a specific surface? | Yes, designed to climb steps |  | ✅ |  |
 | 2 | What is the maximum step height? | 10–12 cm |  |  | ✅ |
 | 3 | Is the robot lightweight? | 2–3 kg |  |  | ✅ |
-| 4 | Is the bot user-friendly? | Yes |  |  | ✅ |
-| 5 | Is the control system programmable? | Yes | ✅ |  |  |
+| 4 | Is the bot user-friendly? | Yes | ✅ |  |  |
+| 5 | Is the control system programmable? | Yes |  | ✅ |  |
 | 6 | How is balance maintained? | Proper weight distribution |  | ✅ |  |
 | 7 | Is it resistant to all weather conditions? | No |  |  | ✅ |
 | 8 | What would be the speed of the bot? | 0.2–0.5 m/s |  |  | ✅ |
 | 9 | What is the total project cost? | ₹2500 approx |  |  | ✅ |
-| 10 | Is the robot automatic or semi-automatic? | Semi-automatic |  |  | ✅ |
+| 10 | Is the robot automatic or semi-automatic? | Semi-automatic |  | ✅ |  |
 | 11 | How will the bot move on steps? | Step-by-step mechanism |  | ✅ |  |
-| 12 | What durability objective is considered? | Strong and robust structure |  |  | ✅ |
+| 12 | What durability objective is considered? | Strong and robust structure | ✅ |  |  |
 | 13 | How will the robot control its movements? | Through control system |  | ✅ |  |
-| 14 | How will the robot grip the steps? | Rubber grip wheels |  |  | ✅ |
+| 14 | How will the robot grip the steps? | Rubber grip wheels |  | ✅ |  |
 | 15 | What will be the dimensions of the bot? | 1.5 × 1.5 × 1.5 ft |  |  | ✅ |
 | 16 | How long can the robot operate continuously? | Approximately 2 hours |  |  | ✅ |
 | 17 | What is the main objective of bot? | Efficient step climbing | ✅ |  |  |
